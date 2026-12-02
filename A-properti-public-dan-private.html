@@ -1,11 +1,11 @@
 <!DOCTYPE HTML>
-<html lang="" >
+<html lang>
     <head>
         <meta charset="UTF-8">
         <meta content="text/html; charset=utf-8" http-equiv="Content-Type">
         <title>Golang Properti Public dan Private (Exported vs Unexported) - Dasar Pemrograman Golang</title>
-        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-        
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="description" content>
         <meta name="generator" content="GitBook 3.2.3">
         
         
@@ -16,15 +16,19 @@
     
             
                 
+                <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@docsearch/css@3">
+                
+            
+                
+                <link rel="stylesheet" href="gitbook/gitbook-plugin-docsearch-v3/style.css">
+                
+            
+                
                 <link rel="stylesheet" href="gitbook/gitbook-plugin-disqus/plugin.css" media="print" onload="this.media='all'">
                 
             
                 
                 <link rel="stylesheet" href="gitbook/gitbook-plugin-highlight/website.css" media="print" onload="this.media='all'">
-                
-            
-                
-                <link rel="stylesheet" href="gitbook/gitbook-plugin-search/search.css" media="print" onload="this.media='all'">
                 
             
                 
@@ -37,31 +41,23 @@
 
     
         
-    
-        
-    
-        
-    
-        
-    
-        
-    
+        <link rel="stylesheet" href="style-website-v4.css">
         
     
 
         
     
     
-    <meta  name="google-site-verification"  content="UZnxS2Dk3fm2_Elms3a__56Q_oQ3sQ1h0SVXXlHSmbE" >
+    <meta name="google-site-verification" content="UZnxS2Dk3fm2_Elms3a__56Q_oQ3sQ1h0SVXXlHSmbE">
     
-    <meta  name="og:image"  content="https://dasarpemrogramangolang.novalagung.com/images/cover_fb_share.jpg" >
+    <meta name="og:image" content="https://dasarpemrogramangolang.novalagung.com/images/cover_fb_share.jpg">
     
-    <meta  name="twitter:image"  content="https://dasarpemrogramangolang.novalagung.com/images/cover_fb_share.jpg" >
-    
-    
+    <meta name="twitter:image" content="https://dasarpemrogramangolang.novalagung.com/images/cover_fb_share.jpg">
     
     
-    <meta name="HandheldFriendly" content="true"/>
+    
+    
+    <meta name="HandheldFriendly" content="true">
     <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-status-bar-style" content="black">
@@ -69,24 +65,26 @@
     <link rel="shortcut icon" href="gitbook/images/favicon.ico" type="image/x-icon">
 
     
-    <link rel="next" href="A-interface.html" />
+    <link rel="next" href="A-interface.html">
     
     
-    <link rel="prev" href="A-method.html" />
+    <link rel="prev" href="A-method.html">
     
 
 
-    <link rel="stylesheet" href="gitbook/adjustment.css?v=2.2021.04.04.112632"><script async defer src="https://buttons.github.io/buttons.js"></script></head>
+    <script async defer src="https://buttons.github.io/buttons.js"></script><script async src="https://www.googletagmanager.com/gtag/js?id=G-MZ74P74K72"></script>
+		<script>
+			window.dataLayer = window.dataLayer || [];
+			function gtag(){dataLayer.push(arguments);}
+			gtag('js', new Date());
+			gtag('config', 'G-MZ74P74K72');
+		</script></head>
     <body>
         
 <div class="book">
-    <div class="book-summary">
+    <div class="book-summary"><div id="book-search-input"><div id="book-doc-search-input"></div></div>
         
             
-<div id="book-search-input" role="search">
-    <input type="text" placeholder="Type to search" />
-</div>
-
             
                 <nav role="navigation">
                 
@@ -115,12 +113,51 @@
             
         </li>
     
-        <li class="chapter " data-level="1.2" data-path="CONTRIBUTORS.html">
+        <li class="chapter " data-level="1.2" data-path="CHANGELOG.html">
             
-                <a href="CONTRIBUTORS.html">
+                <a href="CHANGELOG.html">
             
                     
-                    Kontributor
+                    Version Changelogs &amp; Updates
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.3" data-path="download-ebook.html">
+            
+                <a href="download-ebook.html">
+            
+                    
+                    Download Ebook
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.4" data-path="CONTRIBUTING.html">
+            
+                <a href="CONTRIBUTING.html">
+            
+                    
+                    Author &amp; Contributors
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.5" data-path="DISTRIBUTION.html">
+            
+                <a href="DISTRIBUTION.html">
+            
+                    
+                    Lisensi dan Distribusi Konten
             
                 </a>
             
@@ -135,12 +172,26 @@
         
         
     
-        <li class="chapter " data-level="2.1" >
+        <li class="chapter " data-level="2.1">
             
-                <a target="_blank" href="https://www.udemy.com/course/praktis-belajar-docker-dan-kubernetes-untuk-pemula/?couponCode=BIGSALEAPRIL">
+                <span>
             
                     
-                    Course Mendeploy Aplikasi Go ke Docker dan Kubernetes (PROMO!)
+                    Referensi Belajar Lainnya
+            
+                </span>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="2.1.1">
+            
+                <a target="_blank" href="https://dasarpemrogramanpython.novalagung.com/">
+            
+                    
+                    &#x1F4D6; Dasar Pemrograman Python
             
                 </a>
             
@@ -148,16 +199,47 @@
             
         </li>
     
-        <li class="chapter " data-level="2.2" >
+        <li class="chapter " data-level="2.1.2">
             
-                <a target="_blank" href="https://devops.novalagung.com/">
+                <a target="_blank" href="https://dasarpemrogramanrust.novalagung.com/">
             
                     
-                    Belajar Devops
+                    &#x1F4D6; Dasar Pemrograman Rust
             
                 </a>
             
 
+            
+        </li>
+    
+        <li class="chapter " data-level="2.1.3">
+            
+                <a target="_blank" href="https://howto.novalagung.com">
+            
+                    
+                    &#x1F4D6; How To
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="2.1.4">
+            
+                <a target="_blank" href="https://www.udemy.com/course/praktis-belajar-docker-dan-kubernetes-untuk-pemula/">
+            
+                    
+                    &#x25B6;&#xFE0F; Udemy Course: Belajar Docker &amp; Kubernetes
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
             
         </li>
     
@@ -168,7 +250,7 @@
         
         
     
-        <li class="chapter " data-level="3.1" >
+        <li class="chapter " data-level="3.1">
             
                 <span>
             
@@ -226,7 +308,7 @@
                 <a href="A-gopath-dan-workspace.html">
             
                     
-                    A.4. Setup GOPATH Dan Workspace
+                    A.4. Setup GOPATH dan Workspace
             
                 </a>
             
@@ -460,7 +542,7 @@
                 <a href="A-fungsi-sebagai-parameter.html">
             
                     
-                    A.22. Fungsi Sebagai parameter
+                    A.22. Fungsi Sebagai Parameter
             
                 </a>
             
@@ -538,7 +620,7 @@
                 <a href="A-interface-kosong.html">
             
                     
-                    A.28. Interface Kosong
+                    A.28. Any / interface{} / Interface Kosong
             
                 </a>
             
@@ -616,7 +698,7 @@
                 <a href="A-channel-range-close.html">
             
                     
-                    A.34. Channel - Range & Close
+                    A.34. Channel - Range &amp; Close
             
                 </a>
             
@@ -642,7 +724,7 @@
                 <a href="A-defer-exit.html">
             
                     
-                    A.36. Defer & Exit
+                    A.36. Defer &amp; Exit
             
                 </a>
             
@@ -655,7 +737,7 @@
                 <a href="A-error-panic-recover.html">
             
                     
-                    A.37. Error, Panic, & Recover
+                    A.37. Error, Panic, &amp; Recover
             
                 </a>
             
@@ -694,7 +776,7 @@
                 <a href="A-time-parsing-format.html">
             
                     
-                    A.40. Time, Parsing Time, & Format Time
+                    A.40. Time, Parsing Time, &amp; Format Time
             
                 </a>
             
@@ -707,7 +789,7 @@
                 <a href="A-timer-ticker-scheduler.html">
             
                     
-                    A.41. Timer, Ticker, & Scheduler
+                    A.41. Timer, Ticker, &amp; Scheduler
             
                 </a>
             
@@ -759,7 +841,7 @@
                 <a href="A-regex.html">
             
                     
-                    A.45. Regex
+                    A.45. Regexp
             
                 </a>
             
@@ -785,7 +867,7 @@
                 <a href="A-hash-sha1.html">
             
                     
-                    A.47. Hash Sha1
+                    A.47. Hash SHA1
             
                 </a>
             
@@ -798,7 +880,7 @@
                 <a href="A-command-line-args-flag.html">
             
                     
-                    A.48. Arguments & Flag
+                    A.48. Arguments &amp; Flag
             
                 </a>
             
@@ -936,12 +1018,25 @@
             
         </li>
     
-        <li class="chapter " data-level="3.1.59" data-path="A-waitgroup.html">
+        <li class="chapter " data-level="3.1.59" data-path="A-table-driven-test.html">
+            
+                <a href="A-table-driven-test.html">
+            
+                    
+                    A.59. Table-Driven Test
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="3.1.60" data-path="A-waitgroup.html">
             
                 <a href="A-waitgroup.html">
             
                     
-                    A.59. sync.WaitGroup
+                    A.60. sync.WaitGroup
             
                 </a>
             
@@ -949,12 +1044,12 @@
             
         </li>
     
-        <li class="chapter " data-level="3.1.60" data-path="A-mutex.html">
+        <li class="chapter " data-level="3.1.61" data-path="A-mutex.html">
             
                 <a href="A-mutex.html">
             
                     
-                    A.60. sync.Mutex
+                    A.61. sync.Mutex
             
                 </a>
             
@@ -962,12 +1057,12 @@
             
         </li>
     
-        <li class="chapter " data-level="3.1.61" data-path="A-go-vendoring.html">
+        <li class="chapter " data-level="3.1.62" data-path="A-go-vendoring.html">
             
                 <a href="A-go-vendoring.html">
             
                     
-                    A.61. Go Vendoring
+                    A.62. Go Vendoring
             
                 </a>
             
@@ -975,12 +1070,12 @@
             
         </li>
     
-        <li class="chapter " data-level="3.1.62" data-path="A-concurrency-pipeline.html">
+        <li class="chapter " data-level="3.1.63" data-path="A-concurrency-pipeline.html">
             
                 <a href="A-concurrency-pipeline.html">
             
                     
-                    A.62. Concurrency Pattern: Pipeline
+                    A.63. Concurrency Pattern: Pipeline
             
                 </a>
             
@@ -988,12 +1083,12 @@
             
         </li>
     
-        <li class="chapter " data-level="3.1.63" data-path="A-simplified-fan-in-fan-out-pipeline.html">
+        <li class="chapter " data-level="3.1.64" data-path="A-simplified-fan-in-fan-out-pipeline.html">
             
                 <a href="A-simplified-fan-in-fan-out-pipeline.html">
             
                     
-                    A.63. Concurrency Pattern: Simplified Fan-in Fan-out Pipeline
+                    A.64. Concurrency Pattern: Simplified Fan-in Fan-out Pipeline
             
                 </a>
             
@@ -1001,12 +1096,25 @@
             
         </li>
     
-        <li class="chapter " data-level="3.1.64" data-path="A-pipeline-context-cancellation.html">
+        <li class="chapter " data-level="3.1.65" data-path="A-pipeline-context-cancellation.html">
             
                 <a href="A-pipeline-context-cancellation.html">
             
                     
-                    A.64. Concurrency Pattern: Context Cancellation Pipeline
+                    A.65. Concurrency Pattern: Context Cancellation Pipeline
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="3.1.66" data-path="A-golang-generics.html">
+            
+                <a href="A-golang-generics.html">
+            
+                    
+                    A.66. Go Generics
             
                 </a>
             
@@ -1026,7 +1134,7 @@
         
         
     
-        <li class="chapter " data-level="4.1" >
+        <li class="chapter " data-level="4.1">
             
                 <span>
             
@@ -1040,9 +1148,9 @@
             <ul class="articles">
                 
     
-        <li class="chapter " data-level="4.1.1" data-path="B-1-golang-web-hello-world.html">
+        <li class="chapter " data-level="4.1.1" data-path="B-golang-web-hello-world.html">
             
-                <a href="B-1-golang-web-hello-world.html">
+                <a href="B-golang-web-hello-world.html">
             
                     
                     B.1. Golang Web App: Hello World
@@ -1053,9 +1161,9 @@
             
         </li>
     
-        <li class="chapter " data-level="4.1.2" data-path="B-2-routing-http-handlefunc.html">
+        <li class="chapter " data-level="4.1.2" data-path="B-routing-http-handlefunc.html">
             
-                <a href="B-2-routing-http-handlefunc.html">
+                <a href="B-routing-http-handlefunc.html">
             
                     
                     B.2. Routing http.HandleFunc
@@ -1066,9 +1174,9 @@
             
         </li>
     
-        <li class="chapter " data-level="4.1.3" data-path="B-3-routing-static-assets.html">
+        <li class="chapter " data-level="4.1.3" data-path="B-routing-static-assets.html">
             
-                <a href="B-3-routing-static-assets.html">
+                <a href="B-routing-static-assets.html">
             
                     
                     B.3. Routing Static Assets
@@ -1079,12 +1187,12 @@
             
         </li>
     
-        <li class="chapter " data-level="4.1.4" data-path="B-4-template-render-html.html">
+        <li class="chapter " data-level="4.1.4" data-path="B-template-render-html.html">
             
-                <a href="B-4-template-render-html.html">
+                <a href="B-template-render-html.html">
             
                     
-                    B.4. Template: Render HTML Template
+                    B.4. Template: Render HTML
             
                 </a>
             
@@ -1092,12 +1200,12 @@
             
         </li>
     
-        <li class="chapter " data-level="4.1.5" data-path="B-5-template-render-partial-html.html">
+        <li class="chapter " data-level="4.1.5" data-path="B-template-render-partial-html.html">
             
-                <a href="B-5-template-render-partial-html.html">
+                <a href="B-template-render-partial-html.html">
             
                     
-                    B.5. Template: Render Partial HTML Template
+                    B.5. Template: Render Partial HTML
             
                 </a>
             
@@ -1105,12 +1213,12 @@
             
         </li>
     
-        <li class="chapter " data-level="4.1.6" data-path="B-6-template-actions-variables.html">
+        <li class="chapter " data-level="4.1.6" data-path="B-template-actions-variables.html">
             
-                <a href="B-6-template-actions-variables.html">
+                <a href="B-template-actions-variables.html">
             
                     
-                    B.6. Template: Actions & Variables
+                    B.6. Template: Actions &amp; Variables
             
                 </a>
             
@@ -1118,9 +1226,9 @@
             
         </li>
     
-        <li class="chapter " data-level="4.1.7" data-path="B-7-template-functions.html">
+        <li class="chapter " data-level="4.1.7" data-path="B-template-functions.html">
             
-                <a href="B-7-template-functions.html">
+                <a href="B-template-functions.html">
             
                     
                     B.7. Template: Functions
@@ -1131,9 +1239,9 @@
             
         </li>
     
-        <li class="chapter " data-level="4.1.8" data-path="B-8-template-custom-functions.html">
+        <li class="chapter " data-level="4.1.8" data-path="B-template-custom-functions.html">
             
-                <a href="B-8-template-custom-functions.html">
+                <a href="B-template-custom-functions.html">
             
                     
                     B.8. Template: Custom Functions
@@ -1144,9 +1252,9 @@
             
         </li>
     
-        <li class="chapter " data-level="4.1.9" data-path="B-9-render-specific-html-template.html">
+        <li class="chapter " data-level="4.1.9" data-path="B-render-specific-html-template.html">
             
-                <a href="B-9-render-specific-html-template.html">
+                <a href="B-render-specific-html-template.html">
             
                     
                     B.9. Template: Render Specific HTML Template
@@ -1157,9 +1265,9 @@
             
         </li>
     
-        <li class="chapter " data-level="4.1.10" data-path="B-10-render-html-string.html">
+        <li class="chapter " data-level="4.1.10" data-path="B-render-html-string.html">
             
-                <a href="B-10-render-html-string.html">
+                <a href="B-render-html-string.html">
             
                     
                     B.10. Template: Render HTML String
@@ -1170,12 +1278,12 @@
             
         </li>
     
-        <li class="chapter " data-level="4.1.11" data-path="B-11-http-method.html">
+        <li class="chapter " data-level="4.1.11" data-path="B-http-method-basic.html">
             
-                <a href="B-11-http-method.html">
+                <a href="B-http-method-basic.html">
             
                     
-                    B.11. HTTP Method: POST & GET
+                    B.11. HTTP Method: POST &amp; GET
             
                 </a>
             
@@ -1183,12 +1291,12 @@
             
         </li>
     
-        <li class="chapter " data-level="4.1.12" data-path="B-12-form-value.html">
+        <li class="chapter " data-level="4.1.12" data-path="B-form-value.html">
             
-                <a href="B-12-form-value.html">
+                <a href="B-form-value.html">
             
                     
-                    B.12. Form Value
+                    B.12. HTTP Form Value
             
                 </a>
             
@@ -1196,12 +1304,12 @@
             
         </li>
     
-        <li class="chapter " data-level="4.1.13" data-path="B-13-form-upload-file.html">
+        <li class="chapter " data-level="4.1.13" data-path="B-form-upload-file.html">
             
-                <a href="B-13-form-upload-file.html">
+                <a href="B-form-upload-file.html">
             
                     
-                    B.13. Form Upload File
+                    B.13. File Upload: ParseMultipartForm
             
                 </a>
             
@@ -1209,12 +1317,12 @@
             
         </li>
     
-        <li class="chapter " data-level="4.1.14" data-path="B-14-ajax-json-payload.html">
+        <li class="chapter " data-level="4.1.14" data-path="B-ajax-json-payload.html">
             
-                <a href="B-14-ajax-json-payload.html">
+                <a href="B-ajax-json-payload.html">
             
                     
-                    B.14. AJAX JSON Payload
+                    B.14. HTTP Request JSON Payload
             
                 </a>
             
@@ -1222,12 +1330,12 @@
             
         </li>
     
-        <li class="chapter " data-level="4.1.15" data-path="B-15-ajax-json-response.html">
+        <li class="chapter " data-level="4.1.15" data-path="B-ajax-json-response.html">
             
-                <a href="B-15-ajax-json-response.html">
+                <a href="B-ajax-json-response.html">
             
                     
-                    B.15. AJAX JSON Response
+                    B.15. HTTP Response: JSON
             
                 </a>
             
@@ -1235,12 +1343,12 @@
             
         </li>
     
-        <li class="chapter " data-level="4.1.16" data-path="B-16-ajax-multi-upload.html">
+        <li class="chapter " data-level="4.1.16" data-path="B-ajax-multi-upload.html">
             
-                <a href="B-16-ajax-multi-upload.html">
+                <a href="B-ajax-multi-upload.html">
             
                     
-                    B.16. AJAX Multiple File Upload
+                    B.16. Multiple File Upload: MultipartReader
             
                 </a>
             
@@ -1248,9 +1356,9 @@
             
         </li>
     
-        <li class="chapter " data-level="4.1.17" data-path="B-17-download-file.html">
+        <li class="chapter " data-level="4.1.17" data-path="B-download-file.html">
             
-                <a href="B-17-download-file.html">
+                <a href="B-download-file.html">
             
                     
                     B.17. Download File
@@ -1261,9 +1369,9 @@
             
         </li>
     
-        <li class="chapter " data-level="4.1.18" data-path="B-18-http-basic-auth.html">
+        <li class="chapter " data-level="4.1.18" data-path="B-http-basic-auth.html">
             
-                <a href="B-18-http-basic-auth.html">
+                <a href="B-http-basic-auth.html">
             
                     
                     B.18. HTTP Basic Auth
@@ -1274,9 +1382,9 @@
             
         </li>
     
-        <li class="chapter " data-level="4.1.19" data-path="B-19-middleware-using-http-handler.html">
+        <li class="chapter " data-level="4.1.19" data-path="B-middleware-using-http-handler.html">
             
-                <a href="B-19-middleware-using-http-handler.html">
+                <a href="B-middleware-using-http-handler.html">
             
                     
                     B.19. Middleware http.Handler
@@ -1287,9 +1395,9 @@
             
         </li>
     
-        <li class="chapter " data-level="4.1.20" data-path="B-20-custom-mux-multiplexer.html">
+        <li class="chapter " data-level="4.1.20" data-path="B-custom-mux-multiplexer.html">
             
-                <a href="B-20-custom-mux-multiplexer.html">
+                <a href="B-custom-mux-multiplexer.html">
             
                     
                     B.20. Custom Multiplexer
@@ -1300,9 +1408,9 @@
             
         </li>
     
-        <li class="chapter " data-level="4.1.21" data-path="B-21-cookie.html">
+        <li class="chapter " data-level="4.1.21" data-path="B-cookie.html">
             
-                <a href="B-21-cookie.html">
+                <a href="B-cookie.html">
             
                     
                     B.21. HTTP Cookie
@@ -1313,9 +1421,9 @@
             
         </li>
     
-        <li class="chapter " data-level="4.1.22" data-path="B-22-simple-configuration.html">
+        <li class="chapter " data-level="4.1.22" data-path="B-simple-configuration.html">
             
-                <a href="B-22-simple-configuration.html">
+                <a href="B-simple-configuration.html">
             
                     
                     B.22. Simple Configuration
@@ -1326,12 +1434,103 @@
             
         </li>
     
-        <li class="chapter " data-level="4.1.23" data-path="B-server-handler-http-request-cancellation.html">
+        <li class="chapter " data-level="4.1.23" data-path="B-httptest-handler-testing.html">
+            
+                <a href="B-httptest-handler-testing.html">
+            
+                    
+                    B.23. Handler Testing (net/http/httptest)
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="4.1.24" data-path="B-graceful-shutdown.html">
+            
+                <a href="B-graceful-shutdown.html">
+            
+                    
+                    B.24. Graceful Shutdown
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="4.1.25" data-path="B-http-redirect.html">
+            
+                <a href="B-http-redirect.html">
+            
+                    
+                    B.25. HTTP Redirect
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="4.1.26" data-path="B-custom-error-handler.html">
+            
+                <a href="B-custom-error-handler.html">
+            
+                    
+                    B.26. Custom Error Handler
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="4.1.27" data-path="B-request-body-size-limit.html">
+            
+                <a href="B-request-body-size-limit.html">
+            
+                    
+                    B.27. Request Body Size Limit
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="4.1.28" data-path="B-http-timeout-handler.html">
+            
+                <a href="B-http-timeout-handler.html">
+            
+                    
+                    B.28. HTTP Timeout Handler
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="4.1.29" data-path="B-http-handler-context-value.html">
+            
+                <a href="B-http-handler-context-value.html">
+            
+                    
+                    B.29. HTTP Handler Context Value
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="4.1.30" data-path="B-server-handler-http-request-cancellation.html">
             
                 <a href="B-server-handler-http-request-cancellation.html">
             
                     
-                    B.23. Server Handler HTTP Request Cancellation
+                    B.30. HTTP Request Cancellation
             
                 </a>
             
@@ -1351,7 +1550,7 @@
         
         
     
-        <li class="chapter " data-level="5.1" >
+        <li class="chapter " data-level="5.1">
             
                 <span>
             
@@ -1365,12 +1564,12 @@
             <ul class="articles">
                 
     
-        <li class="chapter " data-level="5.1.1" data-path="C-1-echo-routing.html">
+        <li class="chapter " data-level="5.1.1" data-path="C-project-layout-structure.html">
             
-                <a href="C-1-echo-routing.html">
+                <a href="C-project-layout-structure.html">
             
                     
-                    C.1. Echo Framework & Routing
+                    C.1. Project Layout Structure
             
                 </a>
             
@@ -1378,12 +1577,12 @@
             
         </li>
     
-        <li class="chapter " data-level="5.1.2" data-path="C-2-parsing-http-request-payload-echo.html">
+        <li class="chapter " data-level="5.1.2" data-path="C-golang-web-framework.html">
             
-                <a href="C-2-parsing-http-request-payload-echo.html">
+                <a href="C-golang-web-framework.html">
             
                     
-                    C.2. Parsing HTTP Request Payload (Echo)
+                    C.2. Go Web Framework
             
                 </a>
             
@@ -1391,12 +1590,12 @@
             
         </li>
     
-        <li class="chapter " data-level="5.1.3" data-path="C-3-http-request-payload-validation.html">
+        <li class="chapter " data-level="5.1.3" data-path="C-echo-routing.html">
             
-                <a href="C-3-http-request-payload-validation.html">
+                <a href="C-echo-routing.html">
             
                     
-                    C.3. HTTP Request Payload Validation (Validator v9, Echo)
+                    C.3. Echo Framework &amp; Routing
             
                 </a>
             
@@ -1404,12 +1603,12 @@
             
         </li>
     
-        <li class="chapter " data-level="5.1.4" data-path="C-4-http-error-handling.html">
+        <li class="chapter " data-level="5.1.4" data-path="C-parsing-http-request-payload-echo.html">
             
-                <a href="C-4-http-error-handling.html">
+                <a href="C-parsing-http-request-payload-echo.html">
             
                     
-                    C.4. HTTP Error Handling (Validator v9, Echo)
+                    C.4. Parsing HTTP Request Payload (Echo)
             
                 </a>
             
@@ -1417,12 +1616,12 @@
             
         </li>
     
-        <li class="chapter " data-level="5.1.5" data-path="C-5-echo-template-rendering.html">
+        <li class="chapter " data-level="5.1.5" data-path="C-http-request-payload-validation.html">
             
-                <a href="C-5-echo-template-rendering.html">
+                <a href="C-http-request-payload-validation.html">
             
                     
-                    C.5. Template Rendering in Echo
+                    C.5. HTTP Request Payload Validation (Validator v9, Echo)
             
                 </a>
             
@@ -1430,12 +1629,12 @@
             
         </li>
     
-        <li class="chapter " data-level="5.1.6" data-path="C-6-advanced-middleware-and-logging.html">
+        <li class="chapter " data-level="5.1.6" data-path="C-http-error-handling.html">
             
-                <a href="C-6-advanced-middleware-and-logging.html">
+                <a href="C-http-error-handling.html">
             
                     
-                    C.6. Advanced Middleware & Logging (Logrus, Echo Logger)
+                    C.6. HTTP Error Handling (Validator v9, Echo)
             
                 </a>
             
@@ -1443,12 +1642,12 @@
             
         </li>
     
-        <li class="chapter " data-level="5.1.7" data-path="C-7-flag-parser.html">
+        <li class="chapter " data-level="5.1.7" data-path="C-echo-template-rendering.html">
             
-                <a href="C-7-flag-parser.html">
+                <a href="C-echo-template-rendering.html">
             
                     
-                    C.7. CLI Flag Parser (Kingpin)
+                    C.7. Template Rendering in Echo
             
                 </a>
             
@@ -1456,26 +1655,12 @@
             
         </li>
     
-        <li class="chapter " data-level="5.1.8" >
+        <li class="chapter " data-level="5.1.8" data-path="C-advanced-middleware-and-logging.html">
             
-                <span>
-            
-                    
-                    C.8. Advanced Configuration
-            
-                </span>
-            
-
-            
-            <ul class="articles">
-                
-    
-        <li class="chapter " data-level="5.1.8.1" data-path="C-8-A-advanced-configuration-viper.html">
-            
-                <a href="C-8-A-advanced-configuration-viper.html">
+                <a href="C-advanced-middleware-and-logging.html">
             
                     
-                    C.8.A. Advanced Configuration: Viper
+                    C.8. Advanced Middleware &amp; Logging (Logrus, Echo Logger)
             
                 </a>
             
@@ -1483,12 +1668,12 @@
             
         </li>
     
-        <li class="chapter " data-level="5.1.8.2" data-path="C-8-B-best-practice-configuration-env-var.html">
+        <li class="chapter " data-level="5.1.9" data-path="C-flag-parser.html">
             
-                <a href="C-8-B-best-practice-configuration-env-var.html">
+                <a href="C-flag-parser.html">
             
                     
-                    C.8.B. Best Practice Configuration: Environment Variable
+                    C.9. CLI Flag Parser (Kingpin)
             
                 </a>
             
@@ -1496,17 +1681,12 @@
             
         </li>
     
-
-            </ul>
+        <li class="chapter " data-level="5.1.10" data-path="C-advanced-configuration-viper.html">
             
-        </li>
-    
-        <li class="chapter " data-level="5.1.9" data-path="C-9-securecookie.html">
-            
-                <a href="C-9-securecookie.html">
+                <a href="C-advanced-configuration-viper.html">
             
                     
-                    C.9. Secure Cookie (Gorilla Securecookie)
+                    C.10. Advanced Configuration: Viper
             
                 </a>
             
@@ -1514,12 +1694,12 @@
             
         </li>
     
-        <li class="chapter " data-level="5.1.10" data-path="C-10-session.html">
+        <li class="chapter " data-level="5.1.11" data-path="C-best-practice-configuration-env-var.html">
             
-                <a href="C-10-session.html">
+                <a href="C-best-practice-configuration-env-var.html">
             
                     
-                    C.10. Session (Gorilla Session)
+                    C.11. Best Practice Configuration: Environment Variable
             
                 </a>
             
@@ -1527,12 +1707,12 @@
             
         </li>
     
-        <li class="chapter " data-level="5.1.11" data-path="C-12-cors-preflight-request.html">
+        <li class="chapter " data-level="5.1.12" data-path="C-securecookie.html">
             
-                <a href="C-12-cors-preflight-request.html">
+                <a href="C-securecookie.html">
             
                     
-                    C.12. CORS & Preflight Request
+                    C.12. Secure Cookie (Gorilla Securecookie)
             
                 </a>
             
@@ -1540,12 +1720,12 @@
             
         </li>
     
-        <li class="chapter " data-level="5.1.12" data-path="C-13-csrf.html">
+        <li class="chapter " data-level="5.1.13" data-path="C-session.html">
             
-                <a href="C-13-csrf.html">
+                <a href="C-session.html">
             
                     
-                    C.13. CSRF
+                    C.13. Session (Gorilla Session)
             
                 </a>
             
@@ -1553,12 +1733,12 @@
             
         </li>
     
-        <li class="chapter " data-level="5.1.13" data-path="C-14-secure-middleware.html">
+        <li class="chapter " data-level="5.1.14" data-path="C-cors-preflight-request.html">
             
-                <a href="C-14-secure-middleware.html">
+                <a href="C-cors-preflight-request.html">
             
                     
-                    C.14. Secure Middleware
+                    C.14. CORS &amp; Preflight Request
             
                 </a>
             
@@ -1566,12 +1746,12 @@
             
         </li>
     
-        <li class="chapter " data-level="5.1.14" data-path="C-15-http-gzip-compression.html">
+        <li class="chapter " data-level="5.1.15" data-path="C-csrf.html">
             
-                <a href="C-15-http-gzip-compression.html">
+                <a href="C-csrf.html">
             
                     
-                    C.15. HTTP Gzip Compression (gziphandler)
+                    C.15. CSRF
             
                 </a>
             
@@ -1579,12 +1759,12 @@
             
         </li>
     
-        <li class="chapter " data-level="5.1.15" data-path="C-16-send-email.html">
+        <li class="chapter " data-level="5.1.16" data-path="C-secure-middleware.html">
             
-                <a href="C-16-send-email.html">
+                <a href="C-secure-middleware.html">
             
                     
-                    C.16. Send Mail (net/smtp, Gomail v2)
+                    C.16. Secure Middleware
             
                 </a>
             
@@ -1592,12 +1772,12 @@
             
         </li>
     
-        <li class="chapter " data-level="5.1.16" data-path="C-17-read-write-excel-xlsx-file.html">
+        <li class="chapter " data-level="5.1.17" data-path="C-http-gzip-compression.html">
             
-                <a href="C-17-read-write-excel-xlsx-file.html">
+                <a href="C-http-gzip-compression.html">
             
                     
-                    C.17. Read & Write Excel XLSX File (Excelize)
+                    C.17. HTTP Gzip Compression (gziphandler)
             
                 </a>
             
@@ -1605,12 +1785,12 @@
             
         </li>
     
-        <li class="chapter " data-level="5.1.17" data-path="C-18-write-pdf-file.html">
+        <li class="chapter " data-level="5.1.18" data-path="C-send-email.html">
             
-                <a href="C-18-write-pdf-file.html">
+                <a href="C-send-email.html">
             
                     
-                    C.18. Write PDF File (gofpdf)
+                    C.18. Send Mail (net/smtp, Gomail v2)
             
                 </a>
             
@@ -1618,12 +1798,12 @@
             
         </li>
     
-        <li class="chapter " data-level="5.1.18" data-path="C-19-convert-html-to-pdf.html">
+        <li class="chapter " data-level="5.1.19" data-path="C-read-write-excel-xlsx-file.html">
             
-                <a href="C-19-convert-html-to-pdf.html">
+                <a href="C-read-write-excel-xlsx-file.html">
             
                     
-                    C.19. Convert HTML to PDF (go-wkhtmltopdf)
+                    C.19. Read &amp; Write Excel XLSX File (Excelize)
             
                 </a>
             
@@ -1631,12 +1811,12 @@
             
         </li>
     
-        <li class="chapter " data-level="5.1.19" data-path="C-20-scraping-parsing-html.html">
+        <li class="chapter " data-level="5.1.20" data-path="C-write-pdf-file.html">
             
-                <a href="C-20-scraping-parsing-html.html">
+                <a href="C-write-pdf-file.html">
             
                     
-                    C.20. Scraping & Parsing HTML (goquery)
+                    C.20. Write PDF File (gofpdf)
             
                 </a>
             
@@ -1644,12 +1824,12 @@
             
         </li>
     
-        <li class="chapter " data-level="5.1.20" data-path="C-21-xml-parser.html">
+        <li class="chapter " data-level="5.1.21" data-path="C-convert-html-to-pdf.html">
             
-                <a href="C-21-xml-parser.html">
+                <a href="C-convert-html-to-pdf.html">
             
                     
-                    C.21. Parse & Generate XML (etree)
+                    C.21. Convert HTML to PDF (go-wkhtmltopdf)
             
                 </a>
             
@@ -1657,12 +1837,12 @@
             
         </li>
     
-        <li class="chapter " data-level="5.1.21" data-path="C-22-https-tls.html">
+        <li class="chapter " data-level="5.1.22" data-path="C-scraping-parsing-html.html">
             
-                <a href="C-22-https-tls.html">
+                <a href="C-scraping-parsing-html.html">
             
                     
-                    C.22. HTTPS/TLS Web Server
+                    C.22. Scraping &amp; Parsing HTML (goquery)
             
                 </a>
             
@@ -1670,12 +1850,12 @@
             
         </li>
     
-        <li class="chapter " data-level="5.1.22" data-path="C-23-http2-server-push.html">
+        <li class="chapter " data-level="5.1.23" data-path="C-xml-parser.html">
             
-                <a href="C-23-http2-server-push.html">
+                <a href="C-xml-parser.html">
             
                     
-                    C.23. HTTP/2 & HTTP/2 Server Push
+                    C.23. Parse &amp; Generate XML (etree)
             
                 </a>
             
@@ -1683,12 +1863,12 @@
             
         </li>
     
-        <li class="chapter " data-level="5.1.23" data-path="C-24-client-http-request-advanced.html">
+        <li class="chapter " data-level="5.1.24" data-path="C-https-tls.html">
             
-                <a href="C-24-client-http-request-advanced.html">
+                <a href="C-https-tls.html">
             
                     
-                    C.24. Advanced Client HTTP Request
+                    C.24. HTTPS/TLS Web Server
             
                 </a>
             
@@ -1696,12 +1876,12 @@
             
         </li>
     
-        <li class="chapter " data-level="5.1.24" data-path="C-25-secure-insecure-client-http-request.html">
+        <li class="chapter " data-level="5.1.25" data-path="C-http2-server-push.html">
             
-                <a href="C-25-secure-insecure-client-http-request.html">
+                <a href="C-http2-server-push.html">
             
                     
-                    C.25. Secure & Insecure Client HTTP Request
+                    C.25. HTTP/2 &amp; HTTP/2 Server Push
             
                 </a>
             
@@ -1709,12 +1889,12 @@
             
         </li>
     
-        <li class="chapter " data-level="5.1.25" data-path="C-26-golang-ftp.html">
+        <li class="chapter " data-level="5.1.26" data-path="C-client-http-request-advanced.html">
             
-                <a href="C-26-golang-ftp.html">
+                <a href="C-client-http-request-advanced.html">
             
                     
-                    C.26. FTP
+                    C.26. Advanced Client HTTP Request
             
                 </a>
             
@@ -1722,12 +1902,12 @@
             
         </li>
     
-        <li class="chapter " data-level="5.1.26" data-path="C-27-golang-ssh-sftp.html">
+        <li class="chapter " data-level="5.1.27" data-path="C-secure-insecure-client-http-request.html">
             
-                <a href="C-27-golang-ssh-sftp.html">
+                <a href="C-secure-insecure-client-http-request.html">
             
                     
-                    C.27. SSH & SFTP
+                    C.27. Secure &amp; Insecure Client HTTP Request
             
                 </a>
             
@@ -1735,12 +1915,12 @@
             
         </li>
     
-        <li class="chapter " data-level="5.1.27" data-path="C-29-golang-protobuf-implementation.html">
+        <li class="chapter " data-level="5.1.28" data-path="C-golang-ftp.html">
             
-                <a href="C-29-golang-protobuf-implementation.html">
+                <a href="C-golang-ftp.html">
             
                     
-                    C.29. Protobuf
+                    C.28. FTP
             
                 </a>
             
@@ -1748,12 +1928,12 @@
             
         </li>
     
-        <li class="chapter " data-level="5.1.28" data-path="C-30-golang-grpc-protobuf.html">
+        <li class="chapter " data-level="5.1.29" data-path="C-golang-ssh-sftp.html">
             
-                <a href="C-30-golang-grpc-protobuf.html">
+                <a href="C-golang-ssh-sftp.html">
             
                     
-                    C.30. gRPC + Protobuf
+                    C.29. SSH &amp; SFTP
             
                 </a>
             
@@ -1761,9 +1941,35 @@
             
         </li>
     
-        <li class="chapter " data-level="5.1.29" data-path="C-32-golang-jwt.html">
+        <li class="chapter " data-level="5.1.30" data-path="C-golang-protobuf-implementation.html">
             
-                <a href="C-32-golang-jwt.html">
+                <a href="C-golang-protobuf-implementation.html">
+            
+                    
+                    C.30. Protobuf
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="5.1.31" data-path="C-golang-grpc-protobuf.html">
+            
+                <a href="C-golang-grpc-protobuf.html">
+            
+                    
+                    C.31. gRPC + Protobuf
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="5.1.32" data-path="C-golang-jwt.html">
+            
+                <a href="C-golang-jwt.html">
             
                     
                     C.32. JSON Web Token (JWT)
@@ -1774,9 +1980,9 @@
             
         </li>
     
-        <li class="chapter " data-level="5.1.30" data-path="C-33-golang-ldap-authentication.html">
+        <li class="chapter " data-level="5.1.33" data-path="C-golang-ldap-authentication.html">
             
-                <a href="C-33-golang-ldap-authentication.html">
+                <a href="C-golang-ldap-authentication.html">
             
                     
                     C.33. LDAP Authentication
@@ -1787,9 +1993,9 @@
             
         </li>
     
-        <li class="chapter " data-level="5.1.31" data-path="C-34-golang-sso-saml-sp.html">
+        <li class="chapter " data-level="5.1.34" data-path="C-golang-sso-saml-sp.html">
             
-                <a href="C-34-golang-sso-saml-sp.html">
+                <a href="C-golang-sso-saml-sp.html">
             
                     
                     C.34. SSO SAML (Service Provider)
@@ -1800,12 +2006,51 @@
             
         </li>
     
-        <li class="chapter " data-level="5.1.32" data-path="C-dockerize-golang.html">
+        <li class="chapter " data-level="5.1.35" data-path="C-dockerize-golang.html">
             
                 <a href="C-dockerize-golang.html">
             
                     
                     C.35. Dockerize Aplikasi Golang
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="5.1.36" data-path="C-golang-redis.html">
+            
+                <a href="C-golang-redis.html">
+            
+                    
+                    C.36. Redis
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="5.1.37" data-path="C-singleflight.html">
+            
+                <a href="C-singleflight.html">
+            
+                    
+                    C.37. Singleflight
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="5.1.38" data-path="C-golang-aws-s3.html">
+            
+                <a href="C-golang-aws-s3.html">
+            
+                    
+                    C.38. AWS S3
             
                 </a>
             
@@ -1825,7 +2070,7 @@
         
         
     
-        <li class="chapter " data-level="6.1" >
+        <li class="chapter " data-level="6.1">
             
                 <span>
             
@@ -1844,7 +2089,7 @@
                 <a href="D-insert-1mil-csv-record-into-db-in-a-minute.html">
             
                     
-                    D.1. Insert 1 Juta Data dari File CSV Ke Database Server, Menggunakan Teknik Worker Pool, Database Connection Pool, dan Mekanisme Failover
+                    D.1. Insert 1 Juta Rows CSV ke Database Secara Konkuren/Parallel
             
                 </a>
             
@@ -1870,7 +2115,7 @@
                 <a href="D-golang-web-socket-chatting-app.html">
             
                     
-                    D.3. Web Socket: Chatting App
+                    D.3. Web Socket Chatting App
             
                 </a>
             
@@ -1913,7 +2158,7 @@
     <!-- Title -->
     <h1>
         <i class="fa fa-circle-o-notch fa-spin"></i>
-        <a href="." >A.26. Properti Public dan Private (Exported vs Unexported)</a>
+        <a href=".">A.26. Properti Public dan Private (Exported vs Unexported)</a>
     </h1>
 </div>
 
@@ -1923,45 +2168,43 @@
                     <div class="page-wrapper" tabindex="-1" role="main">
                         <div class="page-inner">
                             
-<div id="book-search-results">
-    <div class="search-noresults">
-    
                                 <section class="normal markdown-section">
                                 
                                 <h1 id="a26-properti-public-dan-private-exported-vs-unexported">A.26. Properti Public dan Private (Exported vs Unexported)</h1>
-<p>Bab ini membahas mengenai <em>property modifier</em> public dan private dalam Go. Kapan sebuah struct, fungsi, atau method bisa diakses dari package lain dan kapan tidak.</p>
-<p>Di Go sebenarnya tidak ada istilah <em>public modifier</em> dan <em>private modifier</em>. Yang ada adalah <strong>exported</strong> yang kalau di bahasa lain ekuivalen dengan <em>public modifier</em>, dan <strong>unexported</strong> untuk <em>private modifier</em>.</p>
-<h2 id="a261-peringatan">A.26.1. PERINGATAN</h2>
-<p>Peringatan ini ditulis karena sudah terlalu banyak email yang penulis dapati, perihal error yang muncul ketika mempraktekan beberapa kode pada bab ini.</p>
-<p>Bab ini memiliki beberapa perbedaan dibanding lainnya. Jika pembaca mengikuti secara berurutan, membaca penjelasan dan pembahasan yang sudah tertulis, maka <strong>pasti akan mendapati 3 buah error</strong>. Di tiap-tiap error, sebenarnya sudah terlampir:</p>
+<p>Chapter ini membahas tentang <em>property modifier</em> public dan private yang ada di pemrograman Go. Peran dari <em>property modifier</em> adalah sebagai penentu kapan suatu struct, fungsi, atau method bisa diakses dari package lain dan kapan tidak.</p>
+<p>Di Go sebenarnya tidak ada istilah <em>public modifier</em> dan <em>private modifier</em>. Yang ada adalah <strong>exported</strong> (yang kalau di bahasa lain ekuivalen dengan <em>public modifier</em>), dan <strong>unexported</strong> untuk <em>private modifier</em>.</p>
+<h2 id="a261-intro">A.26.1. Intro</h2>
+<p>Intro ini ditulis agar pembaca tau ekspektasi chapter ini sebenarnya apa.</p>
+<p>Pembahasan kali ini memiliki beberapa perbedaan dibanding chapter lainnya. Jika pembaca mengikuti pembelajaran di chapter ini secara berurutan, dan benar-benar membaca penjelasan serta pembahasan yang sudah tertulis, maka nantinya <strong>pasti menemui 3 buah error</strong>.</p>
+<p>Di setiap error tersebut, sebenarnya sudah terlampir informasi berikut:</p>
 <ol>
 <li>Screenshot error</li>
-<li>Penjelasan penyebab error</li>
-<li>Cara resolve atau solusi dari ketiga error tersebut.</li>
+<li>Penjelasan penyebab terjadinya error</li>
+<li>Cara resolve atau mengatasi error</li>
 </ol>
-<p>Kesimpulan dari email-email yang penulis dapati: <strong>pembaca bingung karena mendapati error, dan tidak tau cara mengatasi error tersebut. Padahal sudah ada keterangan yang jelas bahwa error tersebut pasti muncul, dan juga sudah dijelaskan cara mengatasinya. Ini kemungkinan besar disebabkan karena pembaca hanya copy-paste source code, tanpa membaca penjelasan-penjelasan yang padahal sudah tertulis cukup mendetail</strong>.</p>
+<p>Penulis menerima cukup banyak email dari pembaca mengenai beberapa error di chapter ini. Kesimpulan penulis:</p>
+<p><strong>Pembaca bingung karena mendapati error, dan tidak tau apa yang harus dilakukan. Padahal sudah ada keterangan yang cukup jelas bahwa error tersebut pasti muncul, dan sudah disediakan juga penjelasan beserta cara mengatasinya. Ini kemungkinan besar disebabkan karena pembaca hanya copy-paste source code dari chapter ini, tanpa benar-benar membaca penjelasan yang padahal sudah ditulis cukup detail</strong>.</p>
 <blockquote>
-<p>Oleh karena itu, JANGAN CUMA <em>COPAS</em> SOURCE KODE, TAPI BACA, PELAJARI, DAN PAHAMI! <em>No hard feeling</em> &#x1F44C;&#x1F601;</p>
+<p>Saya sangat anjurkan untuk <strong>tidak hanya <em>copas</em> source code, usahakan dibaca! dipelajari! dan dipahami!</strong> <em>No hard feeling</em> ya &#x1F44C;&#x1F601;</p>
 </blockquote>
 <h2 id="a262-exported-package-dan-unexported-package">A.26.2. Exported Package dan Unexported Package</h2>
-<p>Pengembangan aplikasi dalam <em>real development</em> pasti membutuhkan banyak sekali file program. Tidak mungkin dalam sebuah project semua file memiliki nama package <code>main</code>, biasanya akan dipisah sebagai package berbeda sesuai bagiannya.</p>
+<p>Pengembangan aplikasi dalam <em>real development</em> pasti membutuhkan banyak sekali file program. Tidak mungkin dalam satu buah project semua source code ditulis di hanya 1 package <code>main</code> saja, umumnya akan dipisah ke beberapa package berbeda yang masing-masing punya tugas sendiri yang berbeda satu sama lain.</p>
 <p>Project folder selain berisikan file-file <code>.go</code> juga bisa berisikan sub-folder lainnya. Di Go, setiap folder atau sub-folder adalah satu package, file-file yang ada di dalam sebuah folder package-nya harus sama. Dan package pada file-file tersebut harus berbeda dengan package pada file-file lainnya yang berada pada folder berbeda.</p>
 <blockquote>
-<p>Jadi mudahnya, 1 folder adalah 1 package.</p>
+<p>Sederhananya, 1 folder adalah 1 package.</p>
 </blockquote>
-<p>Dalam sebuah package, biasanya kita menulis sangat banyak komponen, entah itu fungsi, struct, variabel, atau lainnya. Komponen tersebut bisa leluasa digunakan dalam package yang sama. Contoh sederhananya seperti program yang telah kita praktekan di bab sebelum-sebelumnya, dalam package <code>main</code> ada banyak yang di-<em>define</em>: fungsi, variabel, closure, struct, dan lainnya; kesemuanya bisa langsung dimanfaatkan.</p>
-<p>Jika dalam satu program terdapat lebih dari 1 package, atau ada package lain selain <code>main</code>, maka komponen dalam package lain tersebut tidak bisa diakses secara bebas dari file yang package-nya <code>main</code>, karena tiap komponen memiliki hak akses.</p>
-<p>Ada 2 jenis hak akses di Go:</p>
+<p>Dalam sebuah package, biasanya kita menulis sangat banyak komponen, bisa berupa fungsi, struct, variabel, atau lainnya. Komponen-komponen tersebut bisa secara leluasa dipergunakan di kode yang masih berada di dalam package yang sama. Contohnya seperti program yang telah kita praktikkan pada chapter sebelum-sebelumnya, dalam package <code>main</code> ada banyak yang di-<em>define</em>: fungsi, variabel, closure, struct, dan lainnya; semuanya bisa langsung dimanfaatkan.</p>
+<p>Jika dalam satu program terdapat lebih dari 1 package, atau ada package lain selain <code>main</code>, maka komponen dalam package lain tersebut tidak bisa diakses secara bebas dari file yang package-nya <code>main</code>, perlu dilihat dulu level akses yang sudah ditentukan apa.</p>
+<p>Go mengenal 2 jenis level akses atau hak akses:</p>
 <ul>
-<li>Hak akses <strong>Exported</strong> atau <strong>public</strong>. Menandakan komponen tersebut diperbolehkan untuk diakses dari package lain yang berbeda</li>
-<li>Hak akses <strong>Unexported</strong> atau <strong>private</strong>. Berarti komponen hanya bisa diakses dalam package yang sama, bisa dalam satu file saja atau dalam beberapa file yang masih 1 folder.</li>
+<li>Hak akses <strong>Exported</strong> atau <strong>public</strong>. Menandakan bahwa komponen boleh untuk diakses dari package lain</li>
+<li>Hak akses <strong>Unexported</strong> atau <strong>private</strong>. Berarti komponen hanya bisa diakses dari file yang package-nya sama, bisa dalam satu file yang sama atau di file berbeda yang masih 1 folder yang package-nya pastinya sama.</li>
 </ul>
-<p>Penentuan hak akses yang tepat untuk tiap komponen sangatlah penting.</p>
-<p>Di Go cara menentukan level akses atau modifier sangat mudah, penandanya adalah <strong>character case</strong> huruf pertama nama fungsi, struct, variabel, atau lainnya. Ketika namanya diawali dengan huruf kapital menandakan kalau <em>exported</em> (atau <em>public</em>). Dan sebaliknya, jika diawali huruf kecil, berarti <em>unexported</em> (atau private).</p>
+<p>Cara menentukan level akses atau modifier di Go sangat mudah, yaitu dengan mengacu ke <strong>character case</strong> huruf pertama nama fungsi, struct, variabel, atau lainnya. Ketika namanya diawali dengan huruf kapital maka level aksesnya adalah <em>exported</em> (atau <em>public</em>). Dan sebaliknya, jika diawali huruf kecil, berarti <em>unexported</em> (atau private).</p>
 <h2 id="a263-penggunaan-package-import-dan-hak-akses-exported-dan-unexported">A.26.3. Penggunaan Package, Import, Dan Hak Akses <em>Exported</em> dan <em>Unexported</em></h2>
-<p>Agar lebih mudah dipahami, maka langsung saja kita praktekan.</p>
-<p>Pertama buat folder proyek baru bernama <code>belajar-golang-level-akses</code>, inisialisasi sebagai projek dengan nama yang sama. Kemudian buat file baru bernama <code>main.go</code> di dalamnya, lalu set nama package file tersebut sebagai <strong>main</strong>.</p>
-<p>Kemudian, buat sub-folder baru bernama <code>library</code> di dalam folder <code>belajar-golang-level-akses</code>. Didalam folder <code>library</code>, buat file baru <code>library.go</code>, set nama package-nya <strong>library</strong>.</p>
+<p>Agar lebih mudah dipahami, maka langsung saja kita praktikkan.</p>
+<p>Pertama buat folder proyek baru bernama <code>belajar-golang-level-akses</code>, gunakan nama folder tersebut sebagai nama project. Kemudian buat file baru bernama <code>main.go</code> di dalamnya, lalu tentukan nama package file tersebut sebagai <strong>main</strong>.</p>
+<p>Kemudian, buat sub-folder baru bernama <code>library</code> di dalam folder <code>belajar-golang-level-akses</code>. Di dalam folder <code>library</code>, buat file baru <code>library.go</code>, set nama package-nya <strong>library</strong>.</p>
 <p><img src="images/A_properti_public_private_1_folder_structure.png" alt="Dasar Pemrograman Golang - Struktur folder dan file"></p>
 <p>Buka file <code>library.go</code> lalu isi dengan kode berikut.</p>
 <pre><code class="lang-go"><span class="hljs-keyword">package</span> library
@@ -1976,12 +2219,12 @@
     fmt.Println(<span class="hljs-string">&quot;nama saya&quot;</span>, name)
 }
 </code></pre>
-<p>File <code>library.go</code> yang telah dibuat ditentukan nama package-nya adalah <code>library</code> (sesuai dengan nama folder), berisi dua buah fungsi, <code>SayHello()</code> dan <code>introduce()</code>.</p>
+<p>File <code>library.go</code> yang telah dibuat ditentukan nama package-nya adalah <code>library</code> (sesuai dengan nama folder), isinya dua buah fungsi <code>SayHello()</code> dan <code>introduce()</code>.</p>
 <ul>
 <li>Fungsi <code>SayHello()</code>, level aksesnya adalah publik, ditandai dengan nama fungsi diawali huruf besar.</li>
 <li>Fungsi <code>introduce()</code> dengan level akses private, ditandai oleh huruf kecil di awal nama fungsi.</li>
 </ul>
-<p>Selanjutnya kita lakukan tes apakah memang fungsi yang ber-modifier private dalam package <code>library</code> tidak bisa diakses dari package lain.</p>
+<p>Selanjutnya kita siapkan beberapa kode tambahan untuk keperluan testing apakah memang fungsi yang ber-modifier private dalam package <code>library</code> tidak bisa diakses dari package lain.</p>
 <p>Buka file <code>main.go</code>, lalu tulis kode berikut.</p>
 <pre><code class="lang-go"><span class="hljs-keyword">package</span> main
 
@@ -1993,23 +2236,25 @@
 }
 </code></pre>
 <p>Bisa dilihat bahwa package <code>library</code> yang telah dibuat tadi, di-import ke dalam package <code>main</code>.</p>
-<p>Folder utama atau root folder dalam project yang sedang digarap adalah <code>belajar-golang-level-akses</code>, sehingga untuk import package lain yang merupakan subfolder, harus dituliskan lengkap path folder nya, seperti <code>belajar-golang-level-akses/library</code>.</p>
-<p>Penanda root folder adalah tempat dimana file <code>go.mod</code> berada.</p>
-<p>Ok, kita lanjut. Perhatikan kode berikut.</p>
+<p>Di awal telah ditentukan bahwa nama project (yang juga merupakan nama folder) adalah <code>belajar-golang-level-akses</code>, maka untuk import package lain yang merupakan subfolder, pada syntax import harus dituliskan lengkap, contoh: <code>belajar-golang-level-akses/library</code>.</p>
+<blockquote>
+<p>Penanda root folder adalah tempat di mana file <code>go.mod</code> berada</p>
+</blockquote>
+<p>Kembali ke pembahasan kode, silakan perhatikan kode berikut:</p>
 <pre><code class="lang-go">library.SayHello()
 library.introduce(<span class="hljs-string">&quot;ethan&quot;</span>)
 </code></pre>
-<p>Cara pemanggilan fungsi yang berada dalam package lain adalah dengan menuliskan nama package target diikut dengan nama fungsi menggunakan <em>dot notation</em> atau tanda titik, seperti <code>library.SayHello()</code> atau <code>library.introduce(&quot;ethan&quot;)</code></p>
+<p>Cara pemanggilan fungsi yang berada dalam package lain adalah dengan menuliskan nama package target diikut dengan nama fungsi menggunakan <em>dot notation</em> atau tanda titik, seperti <code>library.SayHello()</code> atau <code>library.introduce(&quot;ethan&quot;)</code>.</p>
 <p>OK, sekarang coba jalankan kode yang sudah disiapkan di atas, hasilnya error.</p>
 <p><img src="images/A_properti_public_private_2_error.png" alt="Dasar Pemrograman Golang - Error saat menjalankan program"></p>
-<p>Error di atas disebabkan karena fungsi <code>introduce()</code> yang berada dalam package <code>library</code> memiliki level akses <em>undexported</em> (atau <em>private</em>), fungsi ini tidak bisa diakses dari package lain (pada kasus ini <code>main</code>). Agar bisa diakses, solusinya bisa dengan menjadikannya ke bentuk <em>exported</em> (atau <em>public</em>), atau diubah cara pemanggilannya. Disini kita menggunakan cara ke-2.</p>
-<p>Tambahkan parameter <code>name</code> pada fungsi <code>SayHello()</code>, lalu panggil fungsi <code>introduce()</code> dengan menyisipkan parameter <code>name</code> dari dalam fungsi <code>SayHello()</code>.</p>
+<p>Error di atas disebabkan oleh fungsi <code>introduce()</code> yang berada dalam package <code>library</code> memiliki level akses <em>unexported</em> (atau <em>private</em>), maka fungsi ini tidak bisa diakses dari package lain (pada kasus ini package <code>main</code>). Solusi agar bisa diakses adalah dengan mengubah level aksesnya ke <em>exported</em> (atau <em>public</em>), atau bisa dengan mengubah cara pemanggilannya.</p>
+<p>Ok, sekarang kita akan coba cara ke-2, yaitu mengubah cara pemanggilannya. Tambahkan parameter <code>name</code> pada fungsi <code>SayHello()</code>, lalu masih di dalam fungsi tersebut panggil fungsi <code>introduce()</code> dan gunakan parameter <code>name</code>-nya.</p>
 <pre><code class="lang-go"><span class="hljs-keyword">func</span> SayHello(name <span class="hljs-keyword">string</span>) {
     fmt.Println(<span class="hljs-string">&quot;hello&quot;</span>)
     introduce(name)
 }
 </code></pre>
-<p>Di <code>main</code>, cukup panggil fungsi <code>SayHello()</code> saja, sisipkan sebuah string sebagai parameter.</p>
+<p>Di fungsi <code>main()</code>, cukup panggil fungsi <code>library.SayHello()</code> saja. Isi parameternya dengan nilai string apapun, misalnya <code>&quot;ethan&quot;</code>.</p>
 <pre><code class="lang-go"><span class="hljs-keyword">func</span> main() {
     library.SayHello(<span class="hljs-string">&quot;ethan&quot;</span>)
 }
@@ -2018,7 +2263,7 @@ library.introduce(<span class="hljs-string">&quot;ethan&quot;</span>)
 <p><img src="images/A_properti_public_private_2_success.png" alt="Dasar Pemrograman Golang - Contoh penerapan pemanggilan fungsi dari package berbeda"></p>
 <h2 id="a264-penggunaan-hak-akses-exported-dan-unexported-pada-struct-dan-propertinya">A.26.4. Penggunaan Hak Akses <em>Exported</em> dan <em>Unexported</em> pada Struct dan Propertinya</h2>
 <p>Level akses <em>exported</em> (atau public) dan <em>unexported</em> (atau private) juga bisa diterapkan di fungsi, struct, method, maupun property variabel. Cara penggunaannya sama seperti pada pembahasan sebelumnya, yaitu dengan menentukan <strong>character case</strong> huruf pertama nama komponen, apakah huruf besar atau kecil.</p>
-<p>Belajar tentang level akses di Go akan lebih cepat jika langsung praktek. Oleh karena itu langsung saja. Hapus isi file <code>library.go</code>, buat struct baru dengan nama <code>student</code> didalamnya.</p>
+<p>Ok, lanjut ke praktik berikutnya. Hapus isi file <code>library.go</code>, lalu buat struct baru dengan nama <code>student</code> di dalamnya.</p>
 <pre><code class="lang-go"><span class="hljs-keyword">package</span> library
 
 <span class="hljs-keyword">type</span> student <span class="hljs-keyword">struct</span> {
@@ -2040,21 +2285,21 @@ library.introduce(<span class="hljs-string">&quot;ethan&quot;</span>)
 </code></pre>
 <p>Setelah itu jalankan program.</p>
 <p><img src="images/A_properti_public_private_3_error.png" alt="Dasar Pemrograman Golang - Error saat menjalankan program"></p>
-<p>Error muncul lagi, kali ini penyebabnya adalah karena struct <code>student</code> masih di set sebagai <em>unexported</em>. Ganti ke bentuk <em>exported</em> dengan cara mengubah huruf awalnya menjadi huruf besar, kemudian jalankan ulang.</p>
-<pre><code class="lang-go"><span class="hljs-comment">// pada library/library.go</span>
+<p>Error muncul lagi, kali ini penyebabnya adalah karena struct <code>student</code> level aksesnya adalah <em>unexported</em>. Ubah ke bentuk <em>exported</em> dengan cara mengubah huruf awalnya menjadi huruf besar, kemudian jalankan ulang.</p>
+<pre><code class="lang-go"><span class="hljs-comment">// file library/library.go</span>
 <span class="hljs-keyword">type</span> Student <span class="hljs-keyword">struct</span> {
     Name  <span class="hljs-keyword">string</span>
     grade <span class="hljs-keyword">int</span>
 }
 
-<span class="hljs-comment">// pada main.go</span>
+<span class="hljs-comment">// file main.go</span>
 <span class="hljs-keyword">var</span> s1 = library.Student{<span class="hljs-string">&quot;ethan&quot;</span>, <span class="hljs-number">21</span>}
 fmt.Println(<span class="hljs-string">&quot;name &quot;</span>, s1.Name)
 fmt.Println(<span class="hljs-string">&quot;grade&quot;</span>, s1.grade)
 </code></pre>
-<p>Output:</p>
+<p>Output program:</p>
 <p><img src="images/A_properti_public_private_4_error.png" alt="Dasar Pemrograman Golang - Error lain muncul saat menjalankan program"></p>
-<p>Error masih tetap muncul, tapi kali ini berbeda. Error yang baru ini disebabkan karena salah satu properti dari struct <code>Student</code> adalah <em>unexported</em>. Properti yg dimaksud adalah <code>grade</code>. Ubah ke bentuk <em>exported</em>, lalu jalankan lagi.</p>
+<p>Error masih tetap muncul, tapi kali ini berbeda. Error yang baru ini disebabkan karena salah satu properti dari struct <code>Student</code> adalah <em>unexported</em>. Properti yg dimaksud adalah <code>grade</code>. Solusinya ubah ke bentuk <em>exported</em>, lalu jalankan ulang program.</p>
 <pre><code class="lang-go"><span class="hljs-comment">// pada library/library.go</span>
 <span class="hljs-keyword">type</span> Student <span class="hljs-keyword">struct</span> {
     Name  <span class="hljs-keyword">string</span>
@@ -2066,11 +2311,11 @@ fmt.Println(<span class="hljs-string">&quot;grade&quot;</span>, s1.grade)
 fmt.Println(<span class="hljs-string">&quot;name &quot;</span>, s1.Name)
 fmt.Println(<span class="hljs-string">&quot;grade&quot;</span>, s1.Grade)
 </code></pre>
-<p>Dari contoh program di atas, bisa disimpulkan bahwa untuk menggunakan <code>struct</code> yang berada di package lain, selain nama stuct-nya harus berbentuk <em>exported</em>, properti yang diakses juga harus <em>exported</em> juga.</p>
+<p>Dari contoh program di atas, bisa disimpulkan bahwa untuk menggunakan <code>struct</code> yang berada di package lain, selain nama struct-nya harus berbentuk <em>exported</em>, properti yang diakses juga harus <em>exported</em> juga.</p>
 <p><img src="images/A_properti_public_private_4_success.png" alt="Dasar Pemrograman Golang - Contoh penerapan pemanfaatan struct dan propertynya dari package berbeda"></p>
 <h2 id="a265-import-dengan-prefix-tanda-titik">A.26.5. Import Dengan Prefix Tanda Titik</h2>
-<p>Seperti yang kita tahu, untuk mengakses fungsi/struct/variabel yg berada di package lain, nama package nya perlu ditulis, contohnya seperti pada penggunaan penggunaan <code>library.Student</code> dan <code>fmt.Println()</code>.</p>
-<p>Di Go, komponen yang berada di package lain yang di-import bisa dijadikan se-level dengan komponen package peng-import, caranya dengan menambahkan tanda titik (<code>.</code>) setelah penulisan keyword <code>import</code>. Maksud dari se-level disini adalah, semua properti di package lain yg di-import bisa diakses tanpa perlu menuliskan nama package, seperti ketika mengakses sesuatu dari file yang sama.</p>
+<p>Seperti yang kita tahu, untuk mengakses fungsi/struct/variabel yg berada di package lain, nama package nya perlu ditulis, contohnya seperti pada penggunaan <code>library.Student</code> dan <code>fmt.Println()</code>.</p>
+<p>Di Go, komponen yang berada di package lain yang di-import bisa dijadikan se-level dengan komponen package peng-import, caranya dengan menambahkan tanda titik (<code>.</code>) setelah penulisan keyword <code>import</code>. Maksud dari se-level di sini adalah, semua property di package lain yg di-import bisa diakses tanpa perlu menuliskan nama package, seolah-olah property tersebut berada di file yang sama. Contoh:</p>
 <pre><code class="lang-go"><span class="hljs-keyword">import</span> (
     . <span class="hljs-string">&quot;belajar-golang-level-akses/library&quot;</span>
     <span class="hljs-string">&quot;fmt&quot;</span>
@@ -2083,8 +2328,12 @@ fmt.Println(<span class="hljs-string">&quot;grade&quot;</span>, s1.Grade)
 }
 </code></pre>
 <p>Pada kode di atas package <code>library</code> di-import menggunakan tanda titik. Dengan itu, pemanggilan struct <code>Student</code> tidak perlu dengan menuliskan nama package nya.</p>
-<h2 id="a266-pemanfaatan-alias-ketika-import-package">A.26.6. Pemanfaatan Alias Ketika Import Package</h2>
-<p>Fungsi yang berada di package lain bisa diakses dengan cara menuliskan nama-package diikuti nama fungsi-nya, contohnya seperti <code>fmt.Println()</code>. Package yang sudah di-import tersebut bisa diubah namanya dengan cara menggunakan alias pada saat import. Contohnya bisa dilihat pada kode berikut.</p>
+<blockquote>
+<p>PERINGATAN!</p>
+<p>Penggunaan tanda titik pada saat import package bisa menyebabkan kode menjadi ambigu, karena alasan tersebut teknik import ini kurang direkomendasikan.</p>
+</blockquote>
+<h2 id="a266-pemanfaatan-alias-saat-import-package">A.26.6. Pemanfaatan Alias Saat Import Package</h2>
+<p>Fungsi yang berada di package lain bisa diakses dengan cara menuliskan nama-package diikuti nama fungsi-nya, contohnya seperti <code>fmt.Println()</code>. Package yang sudah di-import tersebut bisa diubah nama pemanggilannya dengan menerapkan teknik alias yang dituliskan saat import. Contohnya bisa dilihat pada kode berikut.</p>
 <pre><code class="lang-go"><span class="hljs-keyword">import</span> (
     f <span class="hljs-string">&quot;fmt&quot;</span>
 )
@@ -2093,12 +2342,12 @@ fmt.Println(<span class="hljs-string">&quot;grade&quot;</span>, s1.Grade)
     f.Println(<span class="hljs-string">&quot;Hello World!&quot;</span>)
 }
 </code></pre>
-<p>Pada kode di-atas, package <code>fmt</code> di tentukan aliasnya adalah <code>f</code>, untuk mengakses <code>Println()</code> cukup dengan <code>f.Println()</code>.</p>
-<h2 id="a267-mengakses-properti-dalam-file-yang-package-nya-sama">A.26.7. Mengakses Properti Dalam File Yang Package-nya Sama</h2>
-<p>Jika properti yang ingin di akses masih dalam satu package tapi berbeda file, cara mengaksesnya bisa langsung dengan memanggil namanya. Hanya saja ketika eksekusi, file-file lain yang yang nama package-nya sama juga ikut dipanggil.</p>
-<p>Langsung saja kita praktekan, buat file baru dalam <code>belajar-golang-level-akses</code> dengan nama <code>partial.go</code>.</p>
+<p>Pada kode di atas, package <code>fmt</code> ditentukan aliasnya adalah <code>f</code>, untuk mengakses <code>Println()</code> cukup dengan <code>f.Println()</code>.</p>
+<h2 id="a267-mengakses-property-dalam-file-yang-package-nya-sama">A.26.7. Mengakses Property Dalam File Yang Package-nya Sama</h2>
+<p>Jika property yang ingin diakses masih dalam satu package tapi file-nya berbeda, cara mengaksesnya bisa langsung dengan memanggil namanya seperti biasa. Hanya saja saat eksekusi, file-file lain yang nama package-nya sama tersebut harus ikut disertakan dalam command <code>go run</code>.</p>
+<p>Langsung saja kita praktikkan, buat file baru dalam folder <code>belajar-golang-level-akses</code> dengan nama <code>partial.go</code>.</p>
 <p><img src="images/A_properti_public_private_5_structure.png" alt="Dasar Pemrograman Golang - File `partial.go` disiapkan setara dengan file `main.go`"></p>
-<p>Tulis kode berikut pada file <code>partial.go</code>. File ini kita set package-nya <code>main</code> (sama dengan nama package file <code>main.go</code>).</p>
+<p>Tulis kode berikut pada file <code>partial.go</code>. File tersebut kita tentukan nama package-nya adalah <code>main</code> (sama dengan nama package file <code>main.go</code>).</p>
 <pre><code class="lang-go"><span class="hljs-keyword">package</span> main
 
 <span class="hljs-keyword">import</span> <span class="hljs-string">&quot;fmt&quot;</span>
@@ -2107,7 +2356,7 @@ fmt.Println(<span class="hljs-string">&quot;grade&quot;</span>, s1.Grade)
     fmt.Println(<span class="hljs-string">&quot;halo&quot;</span>, name)
 }
 </code></pre>
-<p>Hapus semua isi file <code>main.go</code>, lalu silakan tulis kode berikut.</p>
+<p>Hapus semua isi file <code>main.go</code>, ganti dengan kode berikut.</p>
 <pre><code class="lang-go"><span class="hljs-keyword">package</span> main
 
 <span class="hljs-keyword">func</span> main() {
@@ -2116,14 +2365,15 @@ fmt.Println(<span class="hljs-string">&quot;grade&quot;</span>, s1.Grade)
 </code></pre>
 <p>Sekarang terdapat 2 file berbeda (<code>main.go</code> dan <code>partial.go</code>) dengan package adalah sama, <code>main</code>. Pada saat <code>go build</code> atau <code>go run</code>, semua file dengan nama package <code>main</code> harus dituliskan sebagai argumen command.</p>
 <pre><code>go run main.go partial.go
-</code></pre><p>Fungsi <code>sayHello</code> pada file <code>partial.go</code> bisa dikenali meski level aksesnya adalah <em>unexported</em>. Hal ini karena kedua file tersebut (<code>main.go</code> dan <code>partial.go</code>) memiliki package yang sama.</p>
+</code></pre><p>Fungsi <code>sayHello</code> pada file <code>partial.go</code> bisa dikenali meski level aksesnya adalah <em>unexported</em>. Hal ini karena kedua file tersebut (<code>main.go</code> dan <code>partial.go</code>) memiliki nama package yang sama.</p>
 <blockquote>
-<p>Cara lain untuk menjalankan program bisa dengan perintah <code>go run *.go</code>, dengan cara ini tidak perlu menuliskan nama file nya satu per satu.</p>
+<p>Alternatif yang lebih praktis untuk menjalankan program bisa dengan perintah <code>go run *.go</code>, dengan cara ini maka tidak perlu menuliskan nama file-nya satu per satu.</p>
 </blockquote>
 <p><img src="images/A_properti_public_private_6_multi_main.png" alt="Dasar Pemrograman Golang - Pemanggilan fungsi unexported dari dalam package yang sama"></p>
-<h2 id="a2671-fungsi-init">A.26.7.1. Fungsi <code>init()</code></h2>
-<p>Selain fungsi <code>main()</code>, terdapat juga fungsi spesial, yaitu <code>init()</code>. Fungsi ini otomatis dipanggil pertama kali ketika aplikasi di-run. Jika fungsi ini berada dalam package main, maka dipanggil lebih dulu sebelum fungsi <code>main()</code> dieksekusi.</p>
-<p>Langsung saja kita praktekkan. Buka file <code>library.go</code>, hapus isinya lalu isi dengan kode berikut.</p>
+<h2 id="a268-penjelasan-tambahan">A.26.8. Penjelasan Tambahan</h2>
+<h4 id="&#x25C9;-fungsi-init">&#x25C9; Fungsi <code>init()</code></h4>
+<p>Selain fungsi <code>main()</code>, terdapat juga fungsi spesial yaitu <code>init()</code>. Fungsi ini otomatis dipanggil saat pertama kali program dijalankan. Jika fungsi ini ditulis di package-package lain yang di-import di <code>main</code>, maka semua fungsi <code>init()</code> tersebut dipanggil lebih dulu sebelum fungsi <code>main()</code>.</p>
+<p>Agar lebih jelas mari kita praktikkan. Buka file <code>library.go</code>, hapus isinya lalu isi dengan kode berikut.</p>
 <pre><code class="lang-go"><span class="hljs-keyword">package</span> library
 
 <span class="hljs-keyword">import</span> <span class="hljs-string">&quot;fmt&quot;</span>
@@ -2152,35 +2402,23 @@ fmt.Println(<span class="hljs-string">&quot;grade&quot;</span>, s1.Grade)
     fmt.Printf(<span class="hljs-string">&quot;Grade : %d\n&quot;</span>, library.Student.Grade)
 }
 </code></pre>
-<p>Package <code>library</code> di-import, dan variabel <code>Student</code> dikonsumsi. Pada saat import package, fungsi <code>init()</code> yang berada didalamnya langsung dieksekusi.</p>
-<p>Property variabel objek <code>Student</code> akan diisi dan sebuah pesan ditampilkan ke console.</p>
-<p>Dalam sebuah package diperbolehkan ada banyak fungsi <code>init()</code> (urutan eksekusinya adalah sesuai file mana yg terlebih dahulu digunakan). Fungsi ini dipanggil sebelum fungsi <code>main()</code>, pada saat eksekusi program.</p>
+<p>Package <code>library</code> di-import, dan variabel <code>Student</code> dikonsumsi pada fungsi <code>main()</code>. Sewaktu package di-import, fungsi <code>init()</code> yang berada di dalamnya langsung dieksekusi.</p>
+<p>Di dalam fungsi <code>init()</code>, property variabel objek <code>Student</code> diisi dan sebuah pesan ditampilkan ke console.</p>
 <p><img src="images/A_properti_public_private_7_init.png" alt="Dasar Pemrograman Golang - Fungsi `init()`"></p>
+<p>Di Go, setiap package masing-masing boleh memiliki fungsi <code>init()</code>. Fungsi tersebut hanya akan dieksekusi ketika package di-import dengan urutan eksekusinya adalah sesuai dengan package mana yg di-import terlebih dahulu. Dan kesemua fungsi <code>init()</code> dipanggil sebelum fungsi <code>main()</code>.</p>
 <hr>
 <div class="source-code-link">
-    <div class="source-code-link-message">Source code praktek pada bab ini tersedia di Github</div>
+    <div class="source-code-link-message">Source code praktik chapter ini tersedia di Github</div>
     <a href="https://github.com/novalagung/dasarpemrogramangolang-example/tree/master/chapter-A.26-property-public-private" target="_blank">https://github.com/novalagung/dasarpemrogramangolang-example/.../chapter-A.26...</a>
 </div>
+
+<hr>
+<iframe src="partial/ebooks.html" width="100%" height="430px" frameborder="0" scrolling="no"></iframe>
+<iframe src="partial/substack.html" width="100%" height="320px" frameborder="0" scrolling="no"></iframe>
 
                                 
                                 </section>
                             
-    </div>
-    <div class="search-results">
-        <div class="has-results">
-            
-            <h1 class="search-results-title"><span class='search-results-count'></span> results matching "<span class='search-query'></span>"</h1>
-            <ul class="search-results-list"></ul>
-            
-        </div>
-        <div class="no-results">
-            
-            <h1 class="search-results-title">No results matching "<span class='search-query'></span>"</h1>
-            
-        </div>
-    </div>
-</div>
-
                         </div>
                     </div>
                 
@@ -2204,7 +2442,7 @@ fmt.Println(<span class="hljs-string">&quot;grade&quot;</span>, s1.Grade)
     <script>
         var gitbook = gitbook || [];
         gitbook.push(function() {
-            gitbook.page.hasChanged({"page":{"title":"A.26. Properti Public dan Private (Exported vs Unexported)","level":"3.1.26","depth":2,"next":{"title":"A.27. Interface","level":"3.1.27","depth":2,"path":"A-interface.md","ref":"A-interface.md","articles":[]},"previous":{"title":"A.25. Method","level":"3.1.25","depth":2,"path":"A-method.md","ref":"A-method.md","articles":[]},"dir":"ltr"},"config":{"plugins":["ga","disqus","meta","sitemap"],"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"pluginsConfig":{"disqus":{"useIdentifier":false,"shortName":"dasarpemrogramangolang"},"meta":{"content":"","data":[{"name":"google-site-verification","content":"UZnxS2Dk3fm2_Elms3a__56Q_oQ3sQ1h0SVXXlHSmbE"},{"name":"og:image","content":"https://dasarpemrogramangolang.novalagung.com/images/cover_fb_share.jpg"},{"name":"twitter:image","content":"https://dasarpemrogramangolang.novalagung.com/images/cover_fb_share.jpg"}],"name":""},"search":{},"lunr":{"maxIndexSize":1000000,"ignoreSpecialCharacters":false},"fontsettings":{"theme":"white","family":"sans","size":2},"highlight":{},"sitemap":{"hostname":"https://dasarpemrogramangolang.novalagung.com/"},"ga":{"configuration":"auto","token":"UA-27602984-29"},"sharing":{"facebook":true,"twitter":true,"google":false,"weibo":false,"instapaper":false,"vk":false,"all":["facebook","google","twitter","weibo","instapaper"]},"theme-default":{"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"showLevel":false}},"theme":"default","lunr":{"maxIndexSize":1000000000},"pdf":{"pageNumbers":true,"fontSize":12,"fontFamily":"Arial","paperSize":"a4","chapterMark":"pagebreak","pageBreaksBefore":"/","margin":{"right":62,"left":62,"top":56,"bottom":56}},"structure":{"langs":"LANGS.md","readme":"README.md","glossary":"GLOSSARY.md","summary":"SUMMARY.md"},"variables":{},"gitbook":"*"},"file":{"path":"A-properti-public-dan-private.md","mtime":"2021-04-04T11:25:12.724Z","type":"markdown"},"gitbook":{"version":"3.2.3","time":"2021-04-04T11:26:04.407Z"},"basePath":".","book":{"language":""}});
+            gitbook.page.hasChanged({"page":{"title":"A.26. Properti Public dan Private (Exported vs Unexported)","level":"3.1.26","depth":2,"next":{"title":"A.27. Interface","level":"3.1.27","depth":2,"path":"A-interface.md","ref":"A-interface.md","articles":[]},"previous":{"title":"A.25. Method","level":"3.1.25","depth":2,"path":"A-method.md","ref":"A-method.md","articles":[]},"dir":"ltr"},"config":{"gitbook":"*","theme":"default","variables":{},"plugins":["-search","-lunr","docsearch-v3","disqus","meta","sitemap"],"pluginsConfig":{"docsearch":{"appId":"ZV0MXP90GF","apiKey":"f7431c709385fe300da4c2ef2093c43c","indexName":"dasarpemrogramangolang-novalagung"},"disqus":{"useIdentifier":false,"shortName":"dasarpemrogramangolang"},"meta":{"name":"","content":"","data":[{"name":"google-site-verification","content":"UZnxS2Dk3fm2_Elms3a__56Q_oQ3sQ1h0SVXXlHSmbE"},{"name":"og:image","content":"https://dasarpemrogramangolang.novalagung.com/images/cover_fb_share.jpg"},{"name":"twitter:image","content":"https://dasarpemrogramangolang.novalagung.com/images/cover_fb_share.jpg"}]},"docsearch-v3":{},"fontsettings":{"theme":"white","family":"sans","size":2},"highlight":{},"sitemap":{"hostname":"https://dasarpemrogramangolang.novalagung.com/"},"sharing":{"facebook":true,"twitter":true,"google":false,"weibo":false,"instapaper":false,"vk":false,"all":["facebook","google","twitter","weibo","instapaper"]},"theme-default":{"styles":{"pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css","website":"styles/website.css"},"showLevel":false}},"structure":{"langs":"LANGS.md","readme":"README.md","glossary":"GLOSSARY.md","summary":"SUMMARY.md"},"pdf":{"pageNumbers":true,"fontSize":12,"fontFamily":"Arial","paperSize":"a4","chapterMark":"pagebreak","pageBreaksBefore":"/","margin":{"right":10,"left":10,"top":56,"bottom":56}},"styles":{"website":"style-website-v4.css"}},"file":{"path":"A-properti-public-dan-private.md","mtime":"2026-12-02T04:50:26.576Z","type":"markdown"},"gitbook":{"version":"3.2.3","time":"2026-12-02T04:51:00.191Z"},"basePath":".","book":{"language":""}});
         });
     </script>
 </div>
@@ -2214,7 +2452,11 @@ fmt.Println(<span class="hljs-string">&quot;grade&quot;</span>, s1.Grade)
     <script src="gitbook/theme.js"></script>
     
         
-        <script src="gitbook/gitbook-plugin-ga/plugin.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/@docsearch/js@3"></script>
+        
+    
+        
+        <script src="gitbook/gitbook-plugin-docsearch-v3/init.js"></script>
         
     
         
@@ -2222,23 +2464,7 @@ fmt.Println(<span class="hljs-string">&quot;grade&quot;</span>, s1.Grade)
         
     
         
-        <script src="gitbook/gitbook-plugin-disqus/plugin.js"></script>
-        
-    
-        
-        <script src="gitbook/gitbook-plugin-search/search-engine.js"></script>
-        
-    
-        
-        <script src="gitbook/gitbook-plugin-search/search.js"></script>
-        
-    
-        
-        <script src="gitbook/gitbook-plugin-lunr/lunr.min.js"></script>
-        
-    
-        
-        <script src="gitbook/gitbook-plugin-lunr/search-lunr.js"></script>
+        <script src="gitbook/gitbook-plugin-disqus/plugin.js?3.2026.12.02.045113"></script>
         
     
         
@@ -2250,5 +2476,10 @@ fmt.Println(<span class="hljs-string">&quot;grade&quot;</span>, s1.Grade)
         
     
 
-    <div style="position: fixed; top: 10px; right: 30px; padding: 10px; background-color: rgba(255, 255, 255, 0.7);"><a class="github-button" href="https://github.com/novalagung/dasarpemrogramangolang" data-icon="octicon-star" data-size="large" data-show-count="true" aria-label="Star novalagung/dasarpemrogramangolang on GitHub">Star</a>&nbsp;<a class="github-button" href="https://github.com/novalagung" data-size="large" aria-label="Follow @novalagung on GitHub">Follow @novalagung</a><script async defer src="https://buttons.github.io/buttons.js"></script></div></body>
+    <div style="margin-left: 50px; margin-right: 20px; position: fixed; top: 5px; right: 30px; padding: 10px; background-color: rgba(255, 255, 255, 0.7);">
+			<a class="github-button" href="https://github.com/sponsors/novalagung" data-color-scheme="no-preference: light; light: light; dark: dark;" data-icon="octicon-heart" data-size="large" aria-label="Sponsor @novalagung on GitHub">Sponsor</a>&nbsp;
+			<a class="github-button" href="https://github.com/novalagung/dasarpemrogramangolang" data-icon="octicon-star" data-size="large" data-show-count="true" aria-label="Star novalagung/dasarpemrogramangolang on GitHub">Star</a>&nbsp;
+			<a class="github-button" href="https://github.com/novalagung" data-size="large" aria-label="Follow @novalagung on GitHub">Follow @novalagung</a>
+			<script async defer src="https://buttons.github.io/buttons.js"></script>
+		</div></body>
 </html>
